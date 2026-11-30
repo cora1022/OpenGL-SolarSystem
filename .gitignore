@@ -1,0 +1,9 @@
+# Visual Studio 빌드 결과와 사용자 설정
+.vs/
+Debug/
+Release/
+SolarSystem/
+*.user
+
+# 교재 본문을 옮긴 정리 문서 (저작권 때문에 로컬에만 둔다)
+docs/textbook-notes.md
